@@ -694,7 +694,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: 1
   version: 2
-  questName: "Pante\xF2n del analisis Dafo"
+  questName: Tema 10
   description: Inicia tu viaje y resuelve los acertijos
   startAutomatically: 1
   saveUserProgress: 0
